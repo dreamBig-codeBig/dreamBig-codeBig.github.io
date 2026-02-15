@@ -1,0 +1,106 @@
+* {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+#nav-custom {
+    background-color: black;
+}
+
+.navbar-brand,
+.nav-link {
+    color: white;
+    border-radius: 5px;
+}
+
+.navbar-brand:hover {
+    color: white;
+}
+
+.nav-link:hover {
+    background-color: white;
+    color: black;
+    border-radius: 5px;
+}
+
+.aboutMeContainer {
+    display: grid;
+    place-items: center;
+    place-self: center;
+    margin: 13%;
+}
+
+#contactMe, #downloadCodeButton {
+    text-decoration: none;
+    padding: 10px;
+    font-size: 20px;
+    border-radius: 5px;
+    color: black;
+    border: 1.5px solid black;
+}
+
+#contactMe:hover, #downloadCodeButton:hover {
+    color: white;
+    background-color: black;
+    transition-duration: 0.3s;
+}
+
+#introTitleContainer,
+#futureContentContainer,
+#blenderContentContainer,
+#mathAlgorithmContainer {
+    display: grid;
+    place-self: center;
+    place-items: center;
+    margin-bottom: 120px;
+}
+
+#introTitleContainer {
+    margin-top: 80px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    width: 35%;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+#linksToContent {
+    list-style-type: none;
+}
+
+#introTitleContainer {
+    text-align: center;
+    align-content: center;
+}
+
+.row {
+    margin-right: 10px;
+}
+
+.col {
+    margin-top: 20px;
+}
+
+#linkToProject {
+    text-decoration: none;
+    color: black;
+    border-radius: 5px;
+}
+
+img {
+    width: 80%;
+    height: auto;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 4.0px 8.0px 8.0px hsl(0deg 0% 0% / 0.38);
+}
+
+#linkToProject:hover {
+    text-decoration: underline;
+}
+
+#futureContentContainer, #mathAlgorithmContainer, #blenderContentContainer, .aboutMeContainer {
+    text-align: center;
+    padding: 30px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    width: 50%;
+}

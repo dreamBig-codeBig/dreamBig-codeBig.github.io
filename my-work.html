@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link href="styles.css" rel="stylesheet" />
+    <title>My Work</title>
+</head>
+
+<body>
+    <header id="navigationBar">
+        <nav class="navbar navbar-expand" id="nav-custom">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html">Ulises's Page</a>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="index.html">About Me</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="my-work.html">My Work</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main class="myWorkContent">
+        <section class="m-3" id="introTitle">
+            <div id="introTitleContainer">
+                <h1>My Work</h1>
+                <ul class="row" id="linksToContent">
+                    <li class="col">
+                        <a id="linkToProject" href="#blenderAnimationContent"><strong><em>Blender
+                                    Animation</em></strong></a>
+                    </li>
+                    <li class="col"><a id="linkToProject" href="#mathAlgorithmContent"><strong><em>Math
+                                    Algorithm</em></strong></a></li>
+                    <li class="col"><a id="linkToProject" href="#futureContent"><strong><em>Future</em></strong></a>
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <section class="m-3" id="blenderAnimationContent">
+            <div id="blenderContentContainer">
+                <h2><em>Blender Animation</em></h2>
+                <table>
+                    <tr id="blenderAnimationTable">
+                        <td id="imageRow"><img src="Media Player 2_3_2026 5_25_58 PM.png"
+                                alt="This is an image of the start of the blender animation"></td>
+                    </tr>
+                    <tr>
+                        <td id="descriptionRow">
+                            <p>Some time back, I was really interested and invested in 3D design. For this reason I
+                                created a short video animation using blender. In the animation I included some
+                                intermediate techniques to give better effects to the camera movement. Also to the grass
+                                and the eyes of the characters which move as the video progresses.
+                            </p>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+        </section>
+        <section class="m-3" id="mathAlgorithmContent">
+            <div id="mathAlgorithmContainer">
+                <h2><em>Math Algorithm</em></h2>
+                <p>During my time studying Math 221 at UW-Madison, the topic of related rates was interesting but a
+                    little bit tedious sometimes. For this reason I created a program using Java that could solve this
+                    problem by just inputting the asked values. Then the program would give you the result and you are
+                    ready to go. Note: this program was created for entertaining purposes.</p>
+                <a id="downloadCodeButton" href="Program_Code.txt" download>Download Program</a>
+            </div>
+        </section>
+        <section class="m-3" id="futureContent">
+            <div id="futureContentContainer">
+                <h2><em>Future</em></h2>
+                <p>At this point I've been working on the creation of a C game. The game is very simple, it is space
+                    invaders game. It is very simillar to the original game, has life meter or health indicator, you can
+                    move the starcraft and shot the enemies. While also has different levels that increase the
+                    difficulty of
+                    the game.</p>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>
